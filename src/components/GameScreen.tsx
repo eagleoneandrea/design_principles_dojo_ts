@@ -5,7 +5,7 @@ import { CellTile } from './CellTile';
 
 const TILE_SIZE = 48;
 
-const FRAME_INTERVAL = 250;
+const FRAME_INTERVAL = 1000;
 
 interface GameScreenProps {
   world: World;
